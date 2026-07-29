@@ -12,6 +12,13 @@ AGENTS.md
 CLAUDE.md
 _archive/
 skills-lock.json
+# story-setup 原地部署产物（仅本机集成测试，勿提交）
+.story-deployed
+.active-book
+.opencode/
+opencode.json
+.codex/
+.zcode/
 docs/plans/
 __pycache__/
 *.pyc
